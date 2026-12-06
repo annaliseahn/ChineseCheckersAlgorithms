@@ -1,15 +1,11 @@
-"""
-Simulated Annealing Minimax Agent.
-
-Agent interface (what harness.py expects; Minimax, SA-Minimax and TD should follow it):
-    agent.name                       str, shown in the result files
-    agent.new_game()                 optional, called before every game
-    agent.minimax(board, depth, maximizing_player)  returns (score, move)
-
-AI Usage: ChatGPT and Claude were used to debug the code. 
-    The initial code was written by hand, and all AI-generated and suggested code 
-    was reviewed and modified manually by the author. 
-"""
+# AI Usage: ChatGPT and Claude were used to debug the code. This includes:
+#   - Debugging the `choose_move` method to ensure it correctly implements simulated annealing.
+#   - Suggesting "last_nodes" counter to track the number of nodes evaluated during minimax search
+#     in order to analyze the efficiency of the algorithm.
+#   - Finding syntax errors, wrong indentations, and logical issues in the code that
+#     lead to incorrect behavior and/or runtime errors.
+# The initial code was written by hand, and all AI-generated and suggested code 
+# was reviewed and modified manually by the author. 
 
 from minimax import MinimaxAgent
 from engine import get_valid_moves, make_move
