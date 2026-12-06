@@ -1,10 +1,14 @@
 """
-Minimax Agents.
+Minimax Agent.
 
 Agent interface (what harness.py expects; Minimax, SA-Minimax and TD should follow it):
     agent.name                       str, shown in the result files
     agent.new_game()                 optional, called before every game
     agent.minimax(board, depth, maximizing_player)  returns (score, move)
+
+AI Usage: ChatGPT and Claude were used to debug the code. 
+    The initial code was written by hand, and all AI-generated and suggested code 
+    was reviewed and modified manually by the author. 
 """
 
 from engine import get_valid_moves, is_terminal_node, total_distance, make_move
