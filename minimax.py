@@ -47,7 +47,7 @@ class MinimaxAgent:
         maximizing_player (bool): True if the current player is the maximizing player.
         alpha (float): The best value that the maximizer currently can guarantee at that level or above.
         beta (float): The best value that the minimizer currently can guarantee at that level or above.
-        root_player: The
+        root_player: The player who started the minimax search (used for scoring).
         """
 
         if root_player is None:
